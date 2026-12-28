@@ -28,7 +28,7 @@ CRED_PATH = os.path.join(HERE, "credentials.json")
 AUTH_INFO = os.path.expandvars(r"%LOCALAPPDATA%\CodeBuddyExtension\Data\Public\auth\workbuddy-desktop.info")
 STATUS_EP = "/v2/billing/meter/checkin-activity-status"
 
-PROCESS_NAMES = ("WorkBuddy", "workbuddy")
+PROCESS_NAMES = ("WorkBuddy", "WorkBuddy-app", "workbuddy")  # 5.13.x 起主进程名为 WorkBuddy-app
 PROCESS_VM_READ = 0x0010
 PROCESS_QUERY_INFORMATION = 0x0400
 MEM_COMMIT = 0x1000

@@ -1,9 +1,9 @@
 # WorkBuddy 每日积分自动签到
 
-> **版本适配：本发行版适配 WorkBuddy 桌面客户端 5.9.3（Windows）。**
-> 发行标签 `v5.9.3` 表示适配的客户端版本；其他客户端版本未验证，升级后可能需要重新适配。
+> **版本适配：已在 WorkBuddy 桌面客户端 5.9.3 与 5.13.2（Windows）上验证。**
+> 当前发行标签 `v5.13.2` 包含凭据桥对 5.13.x 起 `WorkBuddy-app` 进程名的兼容修复；更高版本未验证，客户端大版本升级后可能需要重新适配。
 >
-> 下载：[适配 5.9.3 的发行版](https://github.com/FIGHTFATE2023/workbuddy-daily-checkin/releases/tag/v5.9.3)，选择附件 `workbuddy-daily-checkin-5.9.3.zip`，解压后双击 `install.cmd`。
+> 下载：[适配 5.13.2 的发行版](https://github.com/FIGHTFATE2023/workbuddy-daily-checkin/releases/tag/v5.13.2)，选择附件 `workbuddy-daily-checkin-5.13.2.zip`，解压后双击 `install.cmd`。
 
 一个无人值守的 Windows 小工具：每天早上 8 点自动领取 WorkBuddy「Buddy 加油站」的每日积分，防止断签（断签清零，第 7 天是 1000 分）。幂等设计——已领过就跳过，重复执行不会多领、不会扣分。
 
@@ -24,7 +24,7 @@
 |---|---|
 | 操作系统 | Windows 10/11（用到 Win32 API 与 PowerShell 通知） |
 | Python | 3.9+，无任何第三方包 |
-| WorkBuddy 桌面客户端 | **5.9.3**；首次取凭据或凭据桥兜底时需要它在运行并已登录 |
+| WorkBuddy 桌面客户端 | **5.9.3 – 5.13.2**（已实测）；首次取凭据或凭据桥兜底时需要它在运行并已登录 |
 
 ## 快速开始
 
@@ -119,6 +119,6 @@ python checkin.py --no-bridge --json
 
 ## 已知限制与免责声明
 
-- 接口路径与凭据形态来自对当前客户端版本的观察，**客户端大版本更新后可能失效**
+- 接口路径与凭据形态来自对 5.9.3 / 5.13.2 的观察，**更高版本客户端大版本更新后仍可能失效**
 - 电脑需在触发时段处于开机状态（错过会在开机后补跑；全天不开机则无法执行）
 - 本工具仅供个人自动化使用，请遵守 WorkBuddy 的服务条款；使用风险自负
